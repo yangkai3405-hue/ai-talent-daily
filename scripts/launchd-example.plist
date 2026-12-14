@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.ai-talent-daily</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/absolute/path/to/ai-talent-daily/scripts/run-daily.sh</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/absolute/path/to/ai-talent-daily</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>REPORT_DATE</key>
+    <string>auto</string>
+    <key>OUTPUT_DIR</key>
+    <string>/absolute/path/to/ai-talent-daily/output</string>
+    <key>CODEX_BIN</key>
+    <string>/absolute/path/to/codex</string>
+    <key>SEND_TO_FEISHU</key>
+    <string>0</string>
+    <key>LARK_BIN</key>
+    <string>/absolute/path/to/lark-cli</string>
+    <key>LARK_PROFILE</key>
+    <string>your-lark-cli-profile</string>
+    <key>LARK_CHAT_ID</key>
+    <string>your-target-chat-id</string>
+  </dict>
+
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+    <dict><key>Weekday</key><integer>2</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+    <dict><key>Weekday</key><integer>3</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+    <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+    <dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+  </array>
+
+  <key>StandardOutPath</key>
+  <string>/absolute/path/to/ai-talent-daily/output/launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/absolute/path/to/ai-talent-daily/output/launchd.err.log</string>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>

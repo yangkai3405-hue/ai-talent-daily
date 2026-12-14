@@ -1,0 +1,18 @@
+# Generated reports and indexes
+output/
+
+# Local environment
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
